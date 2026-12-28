@@ -24,6 +24,10 @@ sh tools/build-pico-fido-esp32s3.sh
 
 対象ボードのフラッシュ容量と書き込み設定の照合は未完了です。書き込み手順と配布用バイナリは照合後に追加します。このリポジトリからの実ビルドは未検証です。
 
+## パスキーの登録・認証
+
+Microsoftアカウントへの紐づけは不要です。Windowsの確認画面が出たら、保存先に物理USBの「セキュリティ キー」を選んでください。
+
 ## 参考元
 
 - [Milix-M/diy-fido-key](https://github.com/Milix-M/diy-fido-key)
