@@ -28,6 +28,8 @@ sh tools/build-pico-fido-esp32s3.sh
 
 Microsoftアカウントへの紐づけは不要です。Windowsの確認画面が出たら、保存先に物理USBの「セキュリティ キー」を選んでください。
 
+USBセキュリティキーのPINと、PCへのサインインに使うWindows HelloのPINは別の設定です。USBキーのPINを求められたら、そのキーに設定したPINを入力してください。
+
 ## 参考元
 
 - [Milix-M/diy-fido-key](https://github.com/Milix-M/diy-fido-key)
